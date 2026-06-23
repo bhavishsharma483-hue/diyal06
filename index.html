@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Diya ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+#loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:9999;
+}
+
+.loaderText{
+font-size:2rem;
+color:#00ffff;
+letter-spacing:3px;
+}
+
+.progress{
+width:300px;
+height:12px;
+background:#111;
+margin-top:20px;
+border-radius:30px;
+overflow:hidden;
+}
+
+.progressBar{
+height:100%;
+width:0%;
+background:linear-gradient(90deg,#ff00ff,#00ffff);
+animation:load 6s linear forwards;
+}
+
+@keyframes load{
+100%{
+width:100%;
+}
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:5rem;
+background:linear-gradient(90deg,#ff00ff,#00ffff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+margin-top:20px;
+font-size:1.4rem;
+max-width:700px;
+}
+
+.btn{
+margin-top:30px;
+padding:18px 40px;
+border:none;
+border-radius:50px;
+font-size:1.2rem;
+cursor:pointer;
+background:linear-gradient(45deg,#ff00ff,#00ffff);
+color:white;
+}
+
+.section{
+padding:120px 20px;
+text-align:center;
+}
+
+.title{
+font-size:3rem;
+color:#00ffff;
+margin-bottom:40px;
+}
+
+.story{
+max-width:900px;
+margin:auto;
+font-size:1.3rem;
+line-height:2;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="loader">
+
+<div class="loaderText">
+INITIALIZING DIYA.EXE ❤️
+</div>
+
+<div class="progress">
+<div class="progressBar"></div>
+</div>
+
+</div>
+
+<canvas id="stars"></canvas>
+
+<section class="hero">
+
+<h1>DIYA ❤️</h1>
+
+<p>
+
+This isn't just a website.
+
+It's a little universe made for someone very special.
+
+Scroll down slowly and enjoy the journey.
+
+</p>
+
+<button class="btn">
+
+Begin Journey ✨
+
+</button>
+
+</section>
+
+<script>
+
+setTimeout(()=>{
+
+document.getElementById("loader").style.display="none";
+
+},6000);
+
+const canvas=document.getElementById("stars");
+
+const ctx=canvas.getContext("2d");
+
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+let stars=[];
+
+for(let i=0;i<300;i++){
+
+stars.push({
+
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+r:Math.random()*2
+
+});
+
+}
+
+function animate(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+ctx.fillStyle="white";
+
+stars.forEach(star=>{
+
+ctx.beginPath();
+
+ctx.arc(star.x,star.y,star.r,0,Math.PI*2);
+
+ctx.fill();
+
+star.y+=0.2;
+
+if(star.y>canvas.height){
+
+star.y=0;
+
+}
+
+});
+
+requestAnimationFrame(animate);
+
+}
+
+animate();
+
+</script>
+<!-- MEMORY TUNNEL -->
+
+<section class="section">
+
+<h2 class="title">
+The Beginning ✨
+</h2>
+
+<div class="story">
+
+<p>
+Among billions of people in this world,
+there came someone who slowly became
+my favorite notification.
+</p>
+
+<br>
+
+<p>
+Someone whose messages could instantly
+change my mood.
+</p>
+
+<br>
+
+<p>
+Someone who turned ordinary moments
+into beautiful memories.
+</p>
+
+<br>
+
+<p>
+And that person is you,
+Diya ❤️
+</p>
+
+</div>
+
+</section>
+
+<!-- FLOATING HEARTS SECTION -->
+
+<section class="section">
+
+<h2 class="title">
+A Little Secret 💖
+</h2>
+
+<div class="story">
+
+<p>
+Sometimes I smile while looking at my phone.
+</p>
+
+<br>
+
+<p>
+People ask why.
+</p>
+
+<br>
+
+<p>
+I never tell them.
+</p>
+
+<br>
+
+<p>
+Because the answer is always the same...
+</p>
+
+<br>
+
+<h1 style="font-size:60px;color:#ff66cc;">
+You ❤️
+</h1>
+
+</div>
+
+</section>
+
+<!-- MEMORY STORY -->
+
+<section class="section">
+
+<h2 class="title">
+My Favorite Moments 🌌
+</h2>
+
+<div class="story">
+
+<p>
+The moments we talked.
+</p>
+
+<br>
+
+<p>
+The moments we laughed.
+</p>
+
+<br>
+
+<p>
+The moments we stayed up longer than we should.
+</p>
+
+<br>
+
+<p>
+The moments that became memories.
+</p>
+
+<br>
+
+<p>
+Those are the moments I keep replaying.
+</p>
+
+</div>
+
+</section>
+
+<style>
+
+.heart{
+position:fixed;
+color:#ff4da6;
+font-size:20px;
+pointer-events:none;
+animation:floatHeart 8s linear forwards;
+z-index:999;
+}
+
+@keyframes floatHeart{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-100vh);
+opacity:0;
+}
+
+}
+
+.glowBox{
+
+max-width:900px;
+margin:auto;
+padding:40px;
+border:1px solid cyan;
+border-radius:25px;
+background:rgba(255,255,255,0.03);
+box-shadow:0 0 30px rgba(0,255,255,0.2);
+
+}
+
+</style>
+
+<section class="section">
+
+<h2 class="title">
+What Makes You Special ❤️
+</h2>
+
+<div class="glowBox">
+
+<p style="font-size:24px;line-height:2;">
+
+Your smile ✨
+
+<br><br>
+
+Your kindness 💕
+
+<br><br>
+
+Your voice 🎵
+
+<br><br>
+
+Your personality 🌸
+
+<br><br>
+
+Your presence ❤️
+
+</p>
+
+</div>
+
+</section>
+
+<script>
+
+function createHeart(){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=
+(Math.random()*25+15)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+}
+
+setInterval(createHeart,500);
+
+</script>
+<!-- LOVE LETTER SECTION -->
+
+<section class="section">
+
+<h2 class="title">
+A Letter For You 💌
+</h2>
+
+<div id="letterBox" class="story"
+style="
+max-width:1000px;
+padding:40px;
+border-radius:25px;
+background:rgba(255,255,255,0.04);
+border:1px solid cyan;
+box-shadow:0 0 25px rgba(0,255,255,0.2);
+">
+</div>
+
+</section>
+
+<!-- DREAM SECTION -->
+
+<section class="section">
+
+<h2 class="title">
+If I Could Freeze Time ⏳
+</h2>
+
+<div class="story">
+
+<p>
+I would freeze the moments
+when we talk for hours.
+</p>
+
+<br>
+
+<p>
+I would freeze the moments
+when you make me laugh.
+</p>
+
+<br>
+
+<p>
+I would freeze every little memory
+that involves you.
+</p>
+
+<br>
+
+<p>
+Because some moments are too beautiful
+to let go.
+</p>
+
+</div>
+
+</section>
+
+<!-- STARRY MESSAGE -->
+
+<section class="section">
+
+<h2 class="title">
+A Message Hidden In The Stars 🌌
+</h2>
+
+<div class="story">
+
+<p>
+Every star above reminds me
+that even in a huge universe,
+some people feel special.
+</p>
+
+<br>
+
+<p>
+And among billions of people,
+you somehow became my favorite.
+</p>
+
+<br>
+
+<p style="
+font-size:40px;
+color:#ff66cc;
+">
+
+You Matter To Me ❤️
+
+</p>
+
+</div>
+
+</section>
+
+<!-- TIMELINE -->
+
+<section class="section">
+
+<h2 class="title">
+Little Things I Love 🌸
+</h2>
+
+<div id="timeline"></div>
+
+</section>
+
+<style>
+
+.timelineItem{
+
+margin:25px auto;
+max-width:700px;
+padding:25px;
+
+border-radius:20px;
+
+background:rgba(255,255,255,0.04);
+
+border-left:4px solid #00ffff;
+
+font-size:22px;
+
+transition:0.5s;
+
+}
+
+.timelineItem:hover{
+
+transform:translateX(10px);
+
+box-shadow:0 0 20px cyan;
+
+}
+
+</style>
+
+<script>
+
+const letterText=`
+
+Dear Diya,
+
+If someone asked me what happiness looks like,
+I wouldn't point to money,
+success,
+or anything fancy.
+
+I'd point toward the moments
+that include you.
+
+The little conversations.
+
+The random laughs.
+
+The silly moments.
+
+The memories.
+
+The way you unknowingly make
+ordinary days feel special.
+
+You became one of my favorite parts
+of life.
+
+And no matter how many people exist
+in this world,
+
+there is only one Diya.
+
+Thank you for existing.
+
+Thank you for being you.
+
+❤️
+
+`;
+
+let letterIndex=0;
+
+function typeWriter(){
+
+if(letterIndex < letterText.length){
+
+document.getElementById("letterBox")
+.innerHTML += letterText.charAt(letterIndex);
+
+letterIndex++;
+
+setTimeout(typeWriter,40);
+
+}
+
+}
+
+typeWriter();
+
+const moments=[
+
+"Your smile 😊",
+"Your laugh 😂",
+"Your voice 🎵",
+"Your kindness ❤️",
+"Your personality ✨",
+"Your honesty 🌸",
+"Your support 🤝",
+"Your positivity ☀️",
+"Your energy ⚡",
+"Your presence 💖",
+"Your confidence 👑",
+"Everything that makes you YOU ❤️"
+
+];
+
+moments.forEach(item=>{
+
+const div=document.createElement("div");
+
+div.className="timelineItem";
+
+div.innerHTML=item;
+
+document.getElementById("timeline")
+.appendChild(div);
+
+});
+
+</script>
+<!-- 50 REASONS SECTION -->
+
+<section class="section">
+
+<h2 class="title">
+50 Reasons Why You're Amazing ❤️
+</h2>
+
+<div id="reasonsGrid"></div>
+
+</section>
+
+<style>
+
+#reasonsGrid{
+
+max-width:1200px;
+margin:auto;
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+
+}
+
+.reasonCard{
+
+padding:25px;
+
+border-radius:20px;
+
+background:rgba(255,255,255,0.04);
+
+border:1px solid #00ffff;
+
+transition:0.5s;
+
+font-size:20px;
+
+}
+
+.reasonCard:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 25px cyan;
+
+}
+
+.counterBox{
+
+display:flex;
+
+justify-content:center;
+
+gap:40px;
+
+flex-wrap:wrap;
+
+margin-top:80px;
+
+}
+
+.counter{
+
+padding:40px;
+
+border-radius:25px;
+
+min-width:220px;
+
+background:rgba(255,255,255,0.04);
+
+border:1px solid #ff66cc;
+
+font-size:40px;
+
+}
+
+.counterText{
+
+font-size:20px;
+
+margin-top:10px;
+
+}
+
+.bigHeart{
+
+font-size:120px;
+
+animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.2);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+</style>
+
+<script>
+
+const reasons=[
+
+"Your smile",
+"Your eyes",
+"Your laugh",
+"Your voice",
+"Your kindness",
+"Your personality",
+"Your honesty",
+"Your confidence",
+"Your positivity",
+"Your caring nature",
+"Your cute moments",
+"Your messages",
+"Your energy",
+"Your support",
+"Your patience",
+"Your loyalty",
+"Your sweetness",
+"Your intelligence",
+"Your style",
+"Your uniqueness",
+"Your presence",
+"Your heart",
+"Your thoughts",
+"Your humor",
+"Your warmth",
+"Your respect",
+"Your attitude",
+"Your honesty",
+"Your innocence",
+"Your beauty",
+"Your strength",
+"Your courage",
+"Your dreams",
+"Your ambitions",
+"Your effort",
+"Your vibe",
+"Your charm",
+"Your spirit",
+"Your excitement",
+"Your happiness",
+"Your calmness",
+"Your simplicity",
+"Your smile again 😊",
+"Your voice again 🎵",
+"Your kindness again ❤️",
+"Your existence",
+"Your memories",
+"Everything about you",
+"The way you are",
+"You ❤️"
+
+];
+
+const grid=document.getElementById("reasonsGrid");
+
+reasons.forEach(reason=>{
+
+let card=document.createElement("div");
+
+card.className="reasonCard";
+
+card.innerHTML="❤️ "+reason;
+
+grid.appendChild(card);
+
+});
+
+</script>
+
+<!-- COUNTERS -->
+
+<section class="section">
+
+<h2 class="title">
+Fun Statistics 📊❤️
+</h2>
+
+<div class="counterBox">
+
+<div class="counter">
+
+∞
+
+<div class="counterText">
+Reasons To Smile
+</div>
+
+</div>
+
+<div class="counter">
+
+100%
+
+<div class="counterText">
+Special
+</div>
+
+</div>
+
+<div class="counter">
+
+24/7
+
+<div class="counterText">
+In My Thoughts
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- HEART SECTION -->
+
+<section class="section">
+
+<div class="bigHeart">
+❤️
+</div>
+
+<h2 class="title">
+Some People Are Special.
+
+Some People Are Rare.
+
+And Then There's You.
+</h2>
+
+<div class="story">
+
+Out of billions of people,
+
+there is only one Diya.
+
+And that's what makes you unforgettable.
+
+✨❤️✨
+
+</div>
+
+</section>
+<!-- GRAND FINALE -->
+
+<section class="section">
+
+<h2 class="title">
+One Last Thing... ❤️
+</h2>
+
+<div class="story">
+
+<p>
+You've reached the end of this little universe.
+</p>
+
+<br>
+
+<p>
+But before you go...
+</p>
+
+<br>
+
+<p>
+There is something I want to say.
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h1 id="loveText">
+
+I LOVE YOU DIYA ❤️
+
+</h1>
+
+<p class="story">
+
+More than words can explain.
+
+More than stars can count.
+
+More than this website can ever show.
+
+</p>
+
+</section>
+
+<section class="section">
+
+<h2 class="title">
+Will You Stay In My Heart Forever? 💖
+</h2>
+
+<button id="yesBtn">
+
+YES ❤️
+
+</button>
+
+<div id="finalMessage">
+
+<h1>
+✨ FOREVER & ALWAYS ✨
+</h1>
+
+<p>
+
+No matter how many days pass,
+
+you'll always be special.
+
+❤️
+
+</p>
+
+</div>
+
+</section>
+
+<style>
+
+#loveText{
+
+font-size:80px;
+
+background:linear-gradient(
+90deg,
+#ff00ff,
+#00ffff,
+#ff66cc
+);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+animation:glow 2s infinite alternate;
+
+}
+
+@keyframes glow{
+
+from{
+filter:drop-shadow(0 0 10px #ff00ff);
+}
+
+to{
+filter:drop-shadow(0 0 35px #00ffff);
+}
+
+}
+
+#yesBtn{
+
+padding:20px 60px;
+
+font-size:24px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+background:linear-gradient(
+45deg,
+#ff00ff,
+#00ffff
+);
+
+color:white;
+
+box-shadow:0 0 20px cyan;
+
+transition:0.5s;
+
+}
+
+#yesBtn:hover{
+
+transform:scale(1.1);
+
+}
+
+#finalMessage{
+
+display:none;
+
+margin-top:50px;
+
+font-size:30px;
+
+animation:appear 2s forwards;
+
+}
+
+@keyframes appear{
+
+from{
+opacity:0;
+transform:scale(0.5);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+.firework{
+
+position:fixed;
+
+font-size:40px;
+
+pointer-events:none;
+
+animation:explode 3s linear forwards;
+
+z-index:9999;
+
+}
+
+@keyframes explode{
+
+0%{
+transform:translateY(0) scale(0.5);
+opacity:1;
+}
+
+100%{
+transform:translateY(-300px) scale(2);
+opacity:0;
+}
+
+}
+
+</style>
+
+<script>
+
+document
+.getElementById("yesBtn")
+.addEventListener("click",()=>{
+
+document
+.getElementById("finalMessage")
+.style.display="block";
+
+for(let i=0;i<80;i++){
+
+setTimeout(()=>{
+
+let fw=document.createElement("div");
+
+fw.className="firework";
+
+fw.innerHTML=
+["🎆","✨","💖","❤️","🎇"]
+[Math.floor(Math.random()*5)];
+
+fw.style.left=
+Math.random()*100+"vw";
+
+fw.style.top=
+Math.random()*100+"vh";
+
+document.body.appendChild(fw);
+
+setTimeout(()=>{
+fw.remove();
+},3000);
+
+},i*100);
+
+}
+
+});
+
+</script>
+
+<footer style="
+padding:60px;
+text-align:center;
+font-size:20px;
+">
+
+Made With ❤️ By Rahul For Diya
+
+<br><br>
+
+🌌 The End 🌌
+
+</footer>
+
+</body>
+</html>
